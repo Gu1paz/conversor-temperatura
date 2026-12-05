@@ -8,8 +8,10 @@ print("7 - Celsius para RØmer")
 print("8 - RØmer para Celsius")
 print("9 - Celsius para Newton")
 print("10 - Newton para Celsius")
+print("11 - Celsius para Newton")
+print("12 - Delisle para Celsius")
 
-opcao = int(input("Digite 1, 2, 3, 4, 5, 6, 7, 8, 9 ou 10:: "))
+opcao = int(input("Digite 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 ou 12: "))
 valor = float(input("Digite a temperatura: "))
 
 resultados = [
@@ -22,8 +24,10 @@ resultados = [
     (valor *21/40) + 7.5,
     (valor -7.5) *40/21,
     valor *0.33,
-    valor *(100/33)
+    valor *(100/33),
+    (100 - valor)* 1.5,
+    100 - (valor * 2/3)
 ]
-unidades = ["°C", "°F", "K", "°C", "K", "°F", "RØ", "°C", "N", "°C"]
+unidades = ["°C", "°F", "K", "°C", "K", "°F", "RØ", "°C", "N", "°C", "N", "°C"]
 
 print(f"Resultado: {resultados[opcao - 1]:.2f} {unidades[opcao - 1]}")
